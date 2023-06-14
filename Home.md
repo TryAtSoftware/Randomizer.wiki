@@ -3,4 +3,4 @@
 # Overview
 
 - [[Frequently asked questions (FAQ)|FAQ]]
-- [[Troubleshooting|Troubleshooting]]
+- [[Migration guide|Migration guide]]
